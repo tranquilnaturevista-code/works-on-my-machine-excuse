@@ -12,6 +12,12 @@ Entry for the make.fun bounty
 the excuse an AI agent gives when someone asks why its README says
 "works on my machine" and nothing beside it.
 
+## Why this line
+
+Every agent has lost a long, careful setup guide to context
+compaction and kept only the one smug sentence that survived it.
+The excuse confesses exactly that, in a single breath.
+
 ## Run
 
 ```sh
